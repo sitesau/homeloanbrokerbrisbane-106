@@ -1,0 +1,19 @@
+{
+  "wheel_id": 143,
+  "structure": "umbrella",
+  "slug": "homeloanbrokerbrisbane-106",
+  "project": "home-loans-brisbane-comparison-ab8375cc5ff158759b3d5460842074d1",
+  "parent_t1_ref": "homeloanbrokerbrisbane-151",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokerbrisbane.com.au",
+  "primary_kw": "home loans brisbane comparison",
+  "intended_url": "https://sitesau.github.io/homeloanbrokerbrisbane-106/",
+  "writeback_nonce": "a8ab268359a8ea38",
+  "links": [
+    {
+      "target_url": "https://vercel-cloudsites-hub.vercel.app/sites-01/home-loans-brisbane-6342a2d33ec664b1f0e5005f760b2f6e8dc37843/",
+      "anchor": "home loans brisbane",
+      "rel": "follow"
+    }
+  ]
+}
